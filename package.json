@@ -1,0 +1,48 @@
+{
+  "name": "zycfc-fs-h5",
+  "private": true,
+  "version": "24.8.1",
+  "description": "Vite移动端模版",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode development",
+    "build:sit": "tsc -b && vite build --mode sit",
+    "build:prod": "tsc -b && vite build --mode production",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "antd-mobile-icons": "^0.3.0",
+    "axios": "^1.7.4",
+    "crypto-js": "^4.2.0",
+    "jsencrypt": "^3.3.2",
+    "query-string": "^9.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.1",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.9.0",
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^22.4.1",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/react-router-dom": "^5.3.3",
+    "@types/uuid": "^10.0.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "cross-env": "^7.0.3",
+    "eslint": "^9.9.0",
+    "eslint-plugin-react-hooks": "^5.1.0-rc.0",
+    "eslint-plugin-react-refresh": "^0.4.9",
+    "globals": "^15.9.0",
+    "inquirer": "^10.1.8",
+    "less": "^4.2.0",
+    "typescript": "^5.5.3",
+    "typescript-eslint": "^8.0.1",
+    "vite": "^5.4.1"
+  },
+  "volta": {
+    "node": "20.12.2"
+  }
+}
